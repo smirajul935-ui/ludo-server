@@ -1,0 +1,10 @@
+{
+  "name": "ludo-backend",
+  "version": "1.0.0",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^11.10.0"
+  }
+}
